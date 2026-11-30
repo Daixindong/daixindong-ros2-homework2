@@ -1,0 +1,5 @@
+string plate_id
+---
+bool available
+string location
+string message
