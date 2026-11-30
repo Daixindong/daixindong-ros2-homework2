@@ -1,0 +1,9 @@
+string plate_id
+string destination
+float32 duration_sec
+---
+bool success
+string message
+---
+float32 progress
+string phase
